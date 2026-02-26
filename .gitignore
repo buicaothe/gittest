@@ -10,6 +10,7 @@ log.txt
 *.doc
 *.docx
 *.pdf
+*.tmp
 
 # Ignore the whole folder and all its contents
 /screen_captures
