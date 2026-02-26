@@ -2,6 +2,7 @@
 # Author        : Bui Cao The - PINFOS25C
 # Description   : Code for git testing purpose
 print('I am a beginner with Git')
+
 print()
 print('Printing output:')
 x = 10
