@@ -1,0 +1,14 @@
+
+# Ignore all files with the following extensions:
+log.txt
+/.git
+/_installations
+/Git_test
+*.txt
+*.png
+*.jpg
+*.doc
+*.docx
+
+# Ignore the whole folder and all its contents
+/screen_captures
