@@ -8,4 +8,4 @@ print('Printing output:')
 x = 10
 y = 10
 print(x+y)
-# Make change to Stash exercise
+# Make change to Stash exercise (this file is in the MASTER branch!)
